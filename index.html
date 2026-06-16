@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OrbitSul | Internet via satélite</title>
+  <meta name="description" content="OrbitSul: internet via satélite de alta velocidade, cobertura nacional, Núcleo Orion e tecnologia desenvolvida no Rio Grande do Sul." />
+  <meta name="theme-color" content="#020617" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="space-bg" aria-hidden="true">
+    <span class="nebula nebula-a"></span>
+    <span class="nebula nebula-b"></span>
+    <span class="nebula nebula-c"></span>
+    <span class="stars-layer stars-one"></span>
+    <span class="stars-layer stars-two"></span>
+    <span class="stars-layer stars-three"></span>
+    <span class="shooting shooting-a"></span>
+    <span class="shooting shooting-b"></span>
+    <span class="shooting shooting-c"></span>
+  </div>
+
+  <header class="topbar" id="topbar">
+    <a href="#inicio" class="brand" aria-label="Página inicial OrbitSul">
+      <img src="assets/logo_orbitsul.png" alt="OrbitSul" />
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">☰</button>
+    <nav class="nav" id="nav" aria-label="Menu principal">
+      <a href="#inicio">Início</a>
+      <a href="#orion">Núcleo Orion</a>
+      <a href="#cobertura">Cobertura</a>
+      <a href="#planos">Planos</a>
+      <a href="#timeline">História</a>
+      <a href="#complexo">Complexo</a>
+      <a href="#fundadores">Fundadores</a>
+      <a href="#contato" class="nav-cta">Área do Cliente</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Internet via satélite • Tecnologia gaúcha • Cobertura nacional</p>
+        <h1>Conectando <span>o Brasil</span> ao futuro.</h1>
+        <p class="hero-text">Internet de alta velocidade para regiões rurais, empresas, escolas, comunidades afastadas e operações onde a fibra não chega. Do campo à cidade, sem limites e sem fronteiras.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#cobertura" id="coverageBtn">Simular cobertura</a>
+          <a class="btn secondary" href="#orion">Abrir Núcleo Orion</a>
+          <button class="btn ghost" id="fairModeBtn" type="button">Modo Feira</button>
+        </div>
+        <div class="hero-stats" id="heroStats">
+          <article><strong data-count="24">0</strong><span>ms de latência média</span></article>
+          <article><strong data-count="128">0</strong><span>satélites monitorados</span></article>
+          <article><strong>100%</strong><span>cobertura nacional</span></article>
+        </div>
+      </div>
+
+      <div class="orbit-scene reveal delay" aria-label="Ilustração espacial da OrbitSul">
+        <div class="deep-space-grid"></div>
+        <div class="planet-glow"></div>
+        <div class="planet">
+          <span class="continent c1"></span>
+          <span class="continent c2"></span>
+          <span class="continent c3"></span>
+          <span class="continent c4"></span>
+        </div>
+        <div class="orbit orbit-1"><span class="sat sat-1">🛰️</span></div>
+        <div class="orbit orbit-2"><span class="sat sat-2">🛰️</span></div>
+        <div class="orbit orbit-3"><span class="sat sat-3">🛰️</span></div>
+        <div class="signal-beam beam-a"></div>
+        <div class="signal-beam beam-b"></div>
+        <div class="signal-beam beam-c"></div>
+        <div class="connection-lines"><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="floating-badge badge-a">Núcleo Orion online</div>
+        <div class="floating-badge badge-b">Sinal nacional ativo</div>
+        <div class="floating-badge badge-c">Rede LEO sincronizada</div>
+      </div>
+    </section>
+
+    <section class="quick-metrics reveal" aria-label="Números da OrbitSul">
+      <article><span>👥</span><strong data-count="2400000">0</strong><p>Usuários conectados</p></article>
+      <article><span>🏫</span><strong data-count="1280">0</strong><p>Escolas rurais atendidas</p></article>
+      <article><span>🌾</span><strong data-count="420">0</strong><p>Fazendas conectadas</p></article>
+      <article><span>⚡</span><strong>98,7%</strong><p>Estabilidade média</p></article>
+    </section>
+
+    <section class="section command" id="orion">
+      <div class="section-head reveal">
+        <p class="eyebrow">OrbitSul Experience</p>
+        <h2>Núcleo Orion: central de controle em tempo real.</h2>
+        <p>Uma simulação visual do centro responsável por monitorar satélites, sinal, rotas de dados e estabilidade da rede OrbitSul em todo o Brasil.</p>
+      </div>
+      <div class="orion-grid">
+        <div class="orion-radar glass reveal">
+          <div class="radar-screen">
+            <span class="radar-sweep"></span>
+            <span class="radar-ring r1"></span>
+            <span class="radar-ring r2"></span>
+            <span class="radar-ring r3"></span>
+            <span class="radar-dot d1"></span>
+            <span class="radar-dot d2"></span>
+            <span class="radar-dot d3"></span>
+            <span class="radar-dot d4"></span>
+            <span class="radar-center"></span>
+          </div>
+          <div class="radar-caption">
+            <b>ORION-LINK</b>
+            <span>Rastreamento orbital sincronizado</span>
+          </div>
+        </div>
+        <div class="telemetry reveal delay">
+          <article class="telemetry-card online">
+            <span>Status orbital</span>
+            <strong>Operacional</strong>
+            <small>128 satélites monitorados</small>
+          </article>
+          <article class="telemetry-card">
+            <span>Latência nacional</span>
+            <strong id="latencyLive">24 ms</strong>
+            <small>Rota inteligente ativa</small>
+          </article>
+          <article class="telemetry-card">
+            <span>Tráfego da rede</span>
+            <strong id="trafficLive">8.7 Tb/s</strong>
+            <small>Distribuição automática</small>
+          </article>
+          <article class="telemetry-card">
+            <span>Datacenter RS</span>
+            <strong>Online</strong>
+            <small>Redundância ativa</small>
+          </article>
+        </div>
+        <div class="network-logs glass reveal">
+          <div class="panel-title">
+            <b>Logs do sistema</b>
+            <span class="live-dot">ao vivo</span>
+          </div>
+          <ul id="systemLogs">
+            <li><span>11:42:08</span> Núcleo Orion sincronizado com satélite OS-19.</li>
+            <li><span>11:42:13</span> Rota de baixa latência ativada para região Sul.</li>
+            <li><span>11:42:21</span> Cobertura rural recalculada com estabilidade alta.</li>
+            <li><span>11:42:34</span> Datacenter principal operando sem incidentes.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section split" id="sobre">
+      <div class="copy-card glass reveal">
+        <p class="eyebrow">Sobre a OrbitSul</p>
+        <h2>Nossa missão é conectar pessoas, negócios e sonhos.</h2>
+        <p>A OrbitSul foi fundada em 2015 por jovens empreendedores gaúchos que buscavam solucionar a falta de acesso à internet em regiões rurais e afastadas do Brasil. Mesmo enfrentando dificuldades financeiras, desafios técnicos e a descrença de investidores, a equipe manteve seu propósito de levar conectividade a todos.</p>
+        <div class="values-row">
+          <div><b>Missão</b><span>Democratizar o acesso à internet de qualidade.</span></div>
+          <div><b>Visão</b><span>Ser referência em conectividade via satélite na América Latina.</span></div>
+          <div><b>Valores</b><span>Inovação, superação, ética e impacto social.</span></div>
+        </div>
+      </div>
+      <div class="media-card reveal delay">
+        <img src="assets/complexo.jpeg" alt="Complexo OrbitSul visto de cima" />
+        <span class="caption">Complexo OrbitSul • Rio Grande do Sul</span>
+      </div>
+    </section>
+
+    <section class="section investor" id="investidor">
+      <div class="investor-copy reveal">
+        <p class="eyebrow">Investidor financiador</p>
+        <h2>Longhua SpaceTech Capital</h2>
+        <p>O avanço da OrbitSul ganhou força com o apoio da Longhua SpaceTech Capital, grupo chinês voltado a infraestrutura espacial, telecomunicações e expansão de redes inteligentes.</p>
+        <p>O investimento permitiu a construção do Complexo OrbitSul, a criação do Núcleo Orion e a implantação de uma fábrica própria de roteadores, fortalecendo a independência tecnológica da operação.</p>
+        <div class="investor-points">
+          <span>✓ Aporte para expansão nacional</span>
+          <span>✓ Tecnologia espacial e telecom</span>
+          <span>✓ Fábrica própria de roteadores</span>
+        </div>
+      </div>
+      <div class="investor-card reveal delay">
+        <div class="investor-logo"><span>龙</span><b>LONGHUA</b><small>SpaceTech Capital</small></div>
+        <div class="investor-list">
+          <article><b>Liderança tecnológica</b><p>Presença estratégica em inovação e infraestrutura.</p></article>
+          <article><b>Pesquisa e desenvolvimento</b><p>Investimentos contínuos em conexão via satélite.</p></article>
+          <article><b>Impacto nacional</b><p>Financiamento para conectar regiões distantes do Brasil.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section coverage" id="cobertura">
+      <div class="section-head reveal">
+        <p class="eyebrow">Cobertura nacional</p>
+        <h2>Simule a disponibilidade OrbitSul.</h2>
+        <p>Preencha os campos abaixo e veja uma simulação visual de cobertura para a sua região.</p>
+      </div>
+      <div class="coverage-grid">
+        <div class="map-card reveal" aria-label="Mapa ilustrativo de cobertura no Brasil">
+          <div class="coverage-orbit"></div>
+          <div class="brazil-map"></div>
+          <span class="pin p1">RS</span>
+          <span class="pin p2">AM</span>
+          <span class="pin p3">GO</span>
+          <span class="pin p4">NE</span>
+          <span class="pin p5">Costa</span>
+          <span class="map-route route-a"></span>
+          <span class="map-route route-b"></span>
+          <span class="map-route route-c"></span>
+        </div>
+        <div class="coverage-simulator glass reveal delay" id="simulador-cobertura">
+          <p class="eyebrow">Simulação de cobertura</p>
+          <h3>Descubra o sinal estimado para sua localidade.</h3>
+          <p class="simulator-intro">Esta simulação considera a localização, tipo de instalação e uso principal para sugerir sinal, latência e plano ideal.</p>
+          <form class="simulator-form" id="coverageForm">
+            <label>
+              Cidade
+              <input id="simCity" type="text" placeholder="Ex.: Gravataí" required />
+            </label>
+            <label>
+              Estado
+              <select id="simState" required>
+                <option value="RS">Rio Grande do Sul</option>
+                <option value="SC">Santa Catarina</option>
+                <option value="PR">Paraná</option>
+                <option value="SP">São Paulo</option>
+                <option value="RJ">Rio de Janeiro</option>
+                <option value="MG">Minas Gerais</option>
+                <option value="GO">Goiás</option>
+                <option value="MT">Mato Grosso</option>
+                <option value="MS">Mato Grosso do Sul</option>
+                <option value="BA">Bahia</option>
+                <option value="PE">Pernambuco</option>
+                <option value="CE">Ceará</option>
+                <option value="AM">Amazonas</option>
+                <option value="PA">Pará</option>
+                <option value="BR">Outro estado</option>
+              </select>
+            </label>
+            <label class="wide">
+              Bairro, estrada, fazenda ou localidade
+              <input id="simDistrict" type="text" placeholder="Ex.: Distrito rural / interior / bairro" required />
+            </label>
+            <label>
+              Tipo de local
+              <select id="simPlace">
+                <option value="residencial">Residência ou sítio</option>
+                <option value="rural">Fazenda / área rural</option>
+                <option value="empresa">Empresa</option>
+                <option value="escola">Escola rural</option>
+                <option value="embarcacao">Embarcação / costa</option>
+              </select>
+            </label>
+            <label>
+              Uso principal
+              <select id="simUse">
+                <option value="basico">Estudo, chamadas e navegação</option>
+                <option value="streaming">Streaming e família</option>
+                <option value="profissional">Empresa, câmeras e operação</option>
+              </select>
+            </label>
+            <button class="btn primary wide" type="submit">Executar simulação orbital</button>
+          </form>
+          <div class="simulation-result" id="simulationResult" aria-live="polite">
+            <span class="signal-dot"></span>
+            <div>
+              <small id="simStatus">Aguardando dados da localidade</small>
+              <strong id="simTitle">Preencha os campos para iniciar.</strong>
+              <p id="simText">O sistema OrbitSul calculará uma estimativa visual de cobertura, latência e plano recomendado.</p>
+              <div class="result-metrics">
+                <span>Sinal estimado <b id="simSignal">--</b></span>
+                <span>Latência <b id="simLatency">--</b></span>
+                <span>Plano ideal <b id="simPlan">--</b></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section experience" id="experience">
+      <div class="section-head reveal">
+        <p class="eyebrow">Cobertura inteligente</p>
+        <h2>Mapa de expansão com pontos de conexão.</h2>
+      </div>
+      <div class="expansion-grid">
+        <article class="region-card reveal"><span>01</span><b>Sul do Brasil</b><p>Base operacional, primeiros clientes rurais e maior concentração técnica.</p><i></i></article>
+        <article class="region-card reveal"><span>02</span><b>Amazônia</b><p>Conexão em comunidades afastadas e regiões com baixa infraestrutura terrestre.</p><i></i></article>
+        <article class="region-card reveal"><span>03</span><b>Centro-Oeste</b><p>Internet para fazendas, logística, gestão agrícola e monitoramento remoto.</p><i></i></article>
+        <article class="region-card reveal"><span>04</span><b>Nordeste rural</b><p>Inclusão digital para escolas, casas e pequenos negócios do interior.</p><i></i></article>
+      </div>
+    </section>
+
+    <section class="section complex" id="complexo">
+      <div class="section-head reveal">
+        <p class="eyebrow">Estrutura própria</p>
+        <h2>Um centro de telecomunicações completo.</h2>
+      </div>
+      <div class="image-frame reveal">
+        <img src="assets/complexo.jpeg" alt="Complexo OrbitSul com centro administrativo, estoque, núcleo central e fábrica de roteadores" />
+        <span class="hotspot h1"><b>Centro ADM</b></span>
+        <span class="hotspot h2"><b>Núcleo Orion</b></span>
+        <span class="hotspot h3"><b>Fábrica de roteadores</b></span>
+        <span class="hotspot h4"><b>Estoque estratégico</b></span>
+      </div>
+      <div class="complex-grid reveal">
+        <article><b>Centro Administrativo Nacional</b><p>Coordenação, atendimento, contratos e operação comercial.</p></article>
+        <article><b>Datacenter Principal</b><p>Gerenciamento de dados, estabilidade e monitoramento.</p></article>
+        <article><b>Centro de Controle Orbital</b><p>Comunicação com satélites e controle do sinal.</p></article>
+        <article><b>Centro de Distribuição Nacional</b><p>Logística para kits, peças, antenas e roteadores.</p></article>
+      </div>
+    </section>
+
+    <section class="section services" id="servicos">
+      <div class="section-head reveal">
+        <p class="eyebrow">Nossos serviços</p>
+        <h2>Soluções para cada tipo de conexão.</h2>
+      </div>
+      <div class="service-grid">
+        <article class="service-card reveal"><span>🏠</span><h3>Residencial rural</h3><p>Internet para casas, sítios, chácaras e regiões sem fibra óptica.</p></article>
+        <article class="service-card reveal"><span>🌾</span><h3>Agronegócio</h3><p>Conectividade para fazendas, sensores, câmeras e gestão remota.</p></article>
+        <article class="service-card reveal"><span>🏫</span><h3>Escolas rurais</h3><p>Acesso digital para educação, pesquisa e inclusão tecnológica.</p></article>
+        <article class="service-card reveal"><span>🚢</span><h3>Embarcações</h3><p>Sinal para operações costeiras, barcos e monitoramento marítimo.</p></article>
+      </div>
+    </section>
+
+    <section class="section kit split">
+      <div class="media-card reveal">
+        <img src="assets/kit_instalacao.jpeg" alt="Kit de instalação OrbitSul com antena, modem, roteador e cabeamento" />
+      </div>
+      <div class="copy-card glass reveal delay">
+        <p class="eyebrow">Kit OrbitSul</p>
+        <h2>Equipamentos preparados para instalação rápida.</h2>
+        <div class="kit-items">
+          <span>Antena receptora</span>
+          <span>Roteador OrbitSul</span>
+          <span>Modem de alta eficiência</span>
+          <span>Suporte técnico</span>
+        </div>
+        <p>O kit é enviado com equipamentos configurados para receber o sinal via satélite e distribuir internet por Wi‑Fi no ambiente.</p>
+      </div>
+    </section>
+
+    <section class="section how split" id="tecnologia">
+      <div class="copy-card glass reveal">
+        <p class="eyebrow">Tecnologia</p>
+        <h2>Como a internet chega até você.</h2>
+        <div class="steps">
+          <article><b>01</b><p>O satélite recebe e transmite dados para a área de cobertura.</p></article>
+          <article><b>02</b><p>A antena OrbitSul capta o sinal diretamente no local instalado.</p></article>
+          <article><b>03</b><p>O roteador transforma o sinal em Wi‑Fi para todos os dispositivos.</p></article>
+        </div>
+      </div>
+      <div class="media-card reveal delay">
+        <img src="assets/como_funciona.jpeg" alt="Infográfico explicando como funciona a internet via satélite" />
+      </div>
+    </section>
+
+    <section class="section timeline" id="timeline">
+      <div class="section-head reveal">
+        <p class="eyebrow">Nossa trajetória</p>
+        <h2>Da garagem ao Complexo OrbitSul.</h2>
+      </div>
+      <div class="timeline-line">
+        <article class="reveal"><span>2015</span><b>Fundação no Rio Grande do Sul</b><p>Jovens empreendedores iniciam o projeto para conectar regiões afastadas.</p></article>
+        <article class="reveal"><span>2018</span><b>Primeiros testes rurais</b><p>Instalações-piloto demonstram o potencial da conexão via satélite.</p></article>
+        <article class="reveal"><span>2020</span><b>Expansão para o Sul</b><p>A OrbitSul amplia atendimento para cidades e comunidades do Sul do país.</p></article>
+        <article class="reveal"><span>2022</span><b>Complexo OrbitSul</b><p>O investimento internacional acelera a construção da estrutura própria.</p></article>
+        <article class="reveal"><span>2024</span><b>Núcleo Orion</b><p>A central de controle entra em operação para gerenciar rede e satélites.</p></article>
+        <article class="reveal"><span>2026</span><b>Cobertura nacional em expansão</b><p>A empresa alcança novas regiões, escolas, fazendas e operações costeiras.</p></article>
+      </div>
+    </section>
+
+    <section class="section plans" id="planos">
+      <div class="section-head reveal">
+        <p class="eyebrow">Planos OrbitSul</p>
+        <h2>Escolha a conexão ideal.</h2>
+        <p>Valores criados para apresentação comercial da OrbitSul, com opções para residências, famílias e operações profissionais.</p>
+      </div>
+      <div class="plans-grid">
+        <article class="plan reveal">
+          <span>Básico Rural</span>
+          <h3>R$ 119,90/mês</h3>
+          <p>Instalação: R$ 299,00</p>
+          <ul><li>Até 150 Mbps</li><li>Wi‑Fi residencial</li><li>Suporte digital</li><li>Ideal para estudo e navegação</li></ul>
+          <a href="#contato" class="btn secondary">Solicitar</a>
+        </article>
+        <article class="plan featured reveal delay">
+          <span>Família Orbit</span>
+          <h3>R$ 179,90/mês</h3>
+          <p>Instalação: R$ 199,00</p>
+          <ul><li>Até 300 Mbps</li><li>Streaming e chamadas</li><li>Roteador OrbitSul Pro</li><li>Suporte prioritário</li></ul>
+          <a href="#contato" class="btn primary">Mais escolhido</a>
+        </article>
+        <article class="plan reveal">
+          <span>Empresarial Orion</span>
+          <h3>R$ 349,90/mês</h3>
+          <p>Instalação sob consulta</p>
+          <ul><li>Até 600 Mbps</li><li>IP dedicado opcional</li><li>Monitoramento 24h</li><li>Ideal para empresas e fazendas</li></ul>
+          <a href="#contato" class="btn secondary">Contratar</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section compare">
+      <div class="section-head reveal">
+        <p class="eyebrow">Diferencial</p>
+        <h2>Internet tradicional x OrbitSul.</h2>
+      </div>
+      <div class="compare-table glass reveal">
+        <div class="compare-row header"><span>Recurso</span><span>Internet comum</span><span>OrbitSul</span></div>
+        <div class="compare-row"><span>Funciona em área rural</span><span>Limitado</span><b>Sim</b></div>
+        <div class="compare-row"><span>Depende de cabeamento</span><span>Sim</span><b>Não</b></div>
+        <div class="compare-row"><span>Instalação em locais remotos</span><span>Difícil</span><b>Facilitada</b></div>
+        <div class="compare-row"><span>Monitoramento orbital</span><span>Não</span><b>Sim</b></div>
+        <div class="compare-row"><span>Cobertura nacional</span><span>Parcial</span><b>Ampliada</b></div>
+      </div>
+    </section>
+
+    <section class="section founders" id="fundadores">
+      <div class="section-head reveal">
+        <p class="eyebrow">Sócios proprietários e fundadores</p>
+        <h2>As pessoas por trás da OrbitSul.</h2>
+      </div>
+      <div class="founder-grid">
+        <article class="founder-card reveal"><span>P</span><b>Pietro</b><small>Fundador</small></article>
+        <article class="founder-card reveal"><span>R</span><b>Raissa</b><small>Sócia proprietária</small></article>
+        <article class="founder-card reveal"><span>A</span><b>Adrieli</b><small>Sócia proprietária</small></article>
+        <article class="founder-card reveal"><span>K</span><b>Kálytha</b><small>Sócia proprietária</small></article>
+        <article class="founder-card reveal"><span>G</span><b>Gustavo</b><small>Sócio proprietário</small></article>
+      </div>
+      <p class="insta reveal">Instagram oficial: <b>@orbitsul</b></p>
+    </section>
+
+    <section class="section contact" id="contato">
+      <div class="contact-card glass reveal">
+        <div>
+          <p class="eyebrow">Atendimento OrbitSul</p>
+          <h2>Pronto para levar internet sem fronteiras?</h2>
+          <p>Simule sua cobertura, escolha um plano e fale com a equipe OrbitSul para ativar sua conexão via satélite.</p>
+        </div>
+        <a class="btn primary" href="https://www.instagram.com/orbitsul" target="_blank" rel="noopener">Abrir Instagram</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <img src="assets/logo_orbitsul.png" alt="OrbitSul" />
+        <p>Internet sem fronteiras. Tecnologia gaúcha para conectar o Brasil.</p>
+      </div>
+      <nav>
+        <b>Empresa</b>
+        <a href="#sobre">Sobre</a>
+        <a href="#investidor">Investidor</a>
+        <a href="#fundadores">Fundadores</a>
+      </nav>
+      <nav>
+        <b>Tecnologia</b>
+        <a href="#orion">Núcleo Orion</a>
+        <a href="#cobertura">Cobertura</a>
+        <a href="#complexo">Complexo</a>
+      </nav>
+      <nav>
+        <b>Contato</b>
+        <a href="https://www.instagram.com/orbitsul" target="_blank" rel="noopener">@orbitsul</a>
+        <a href="#planos">Planos</a>
+      </nav>
+    </div>
+  </footer>
+
+  <button class="assistant-btn" id="assistantBtn" aria-label="Abrir assistente Orion">🤖</button>
+  <div class="assistant-panel" id="assistantPanel" aria-live="polite">
+    <div class="assistant-head"><b>Orion Assistente</b><button id="assistantClose" type="button">×</button></div>
+    <p>Olá, sou o Orion. Posso te levar direto às áreas principais do site:</p>
+    <div class="assistant-actions">
+      <a href="#cobertura">Simular cobertura</a>
+      <a href="#planos">Ver planos</a>
+      <a href="#orion">Núcleo Orion</a>
+      <a href="#complexo">Complexo OrbitSul</a>
+    </div>
+  </div>
+
+  <div class="fair-overlay" id="fairOverlay" aria-hidden="true">
+    <div class="fair-card">
+      <button id="fairClose" type="button">×</button>
+      <p class="eyebrow">Modo Feira CIEE</p>
+      <h2>Apresentação OrbitSul Experience</h2>
+      <p>Use esta sequência para apresentar o projeto com impacto visual.</p>
+      <div class="fair-actions">
+        <a href="#inicio">1. Abertura</a>
+        <a href="#orion">2. Núcleo Orion</a>
+        <a href="#cobertura">3. Simulação</a>
+        <a href="#timeline">4. História</a>
+        <a href="#planos">5. Planos</a>
+      </div>
+    </div>
+  </div>
+
+  <button class="to-top" id="toTop" aria-label="Voltar ao topo">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
